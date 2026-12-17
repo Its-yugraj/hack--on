@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/it_infinitum}
+    driver-class-name: org.postgresql.Driver
+    username: ${POSTGRES_USER:infinitum_admin}
+    password: ${POSTGRES_PASSWORD:change_me_strong_db_password}
+    hikari:
+      maximum-pool-size: 20
+      minimum-idle: 5
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
